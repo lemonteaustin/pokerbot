@@ -1,5 +1,11 @@
-*
-!index.html
-!vercel.json
-
-!preview.png
+# Only index.html (everything is inlined), vercel.json and preview.png are served.
+# Listed by name rather than with a catch-all "*", which hid the whole folder on Git deploys.
+*.py
+*.js
+*.cjs
+*.css
+*.md
+template.html
+.gitignore
+fonts/
+test_results/
